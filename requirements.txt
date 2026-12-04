@@ -1,0 +1,4 @@
+# 核心数值计算首选 PyTorch；NumPy 仅作为绘图接口/辅助依赖。
+torch>=2.2
+matplotlib>=3.8
+numpy>=1.26

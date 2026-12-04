@@ -1,0 +1,13 @@
+name: line-fitting
+channels:
+  - pytorch
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.12
+  - pip
+  - tk
+  - pip:
+      - torch>=2.2
+      - matplotlib>=3.8
+      - numpy>=1.26
